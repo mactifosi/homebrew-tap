@@ -1,6 +1,6 @@
 cask "atzu" do
-  version "1.6.1"
-  sha256 "1c3d2a52791be8d2214299bdd2219683da73116e03bc04ff6ac2cf8794326b1e"
+  version "1.6.4"
+  sha256 "dcd148e8b3c429f9ec8565219bf487eba0ca9dd1439b41dc4162eeb0ea2031ab"
 
   url "https://downloads.atzuno.com/RefreshYourMac-#{version}.dmg"
   name "Atzuno Safe Data Cleaner"
@@ -15,7 +15,7 @@ cask "atzu" do
   auto_updates true
   depends_on macos: :sequoia
 
-  app "Atzu.app"
+  app "Atzuno.app"
 
   zap trash: [
     "~/Library/Application Support/com.johnsheehy.RefreshYourMac",
