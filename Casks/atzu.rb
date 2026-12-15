@@ -1,6 +1,6 @@
 cask "atzu" do
-  version "1.6.6"
-  sha256 "b8e8a74c3c30d0137e590f73fed2e37939d2aaa065176b76d29a4879f0b7af72"
+  version "1.6.7"
+  sha256 "af3316ac85b61537de1b417cd336256d9bb5f6d8d44c474a4bcbc03ff2448222"
 
   url "https://downloads.atzuno.com/RefreshYourMac-#{version}.dmg"
   name "Atzuno Safe Data Cleaner"
